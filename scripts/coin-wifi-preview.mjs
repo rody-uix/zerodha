@@ -726,3 +726,4 @@ const server = http.createServer((req, res) => {
 server.listen(PORT, '0.0.0.0', () => {
   console.log(`Coin by Zerodha Wi-Fi Preview live at http://172.16.144.99:${PORT}`);
 });
+
